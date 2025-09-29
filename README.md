@@ -1,2 +1,3 @@
-# FA-Con2.0
-First Pass at FACon AI Implementation structure
+# FA-Con 2.0
+
+Repo scaffold.
